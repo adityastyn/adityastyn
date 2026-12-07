@@ -11,7 +11,7 @@
 
 <img src="assets/h-about.svg" alt="About" width="100%">
 
-Final-year **B.Tech Computer Science** student at **SRM Institute of Science and Technology** who builds **AI/ML solutions end to end**: LLM-integrated pipelines, deep-learning models, REST APIs and dashboards. Interned at **IIT Madras** (Responsible AI) and **NIT Delhi**, and won **1st place** at the Schneider Electric HMI Hackathon.
+Developer building **AI/ML solutions end to end**: LLM-integrated pipelines, deep-learning models, REST APIs and dashboards. Interned at **IIT Madras** (Responsible AI) and **NIT Delhi**, and won **1st place** at the Schneider Electric HMI Hackathon.
 
 <p align="center"><img src="assets/dot-common.svg" height="12"> Others &nbsp;·&nbsp; <img src="assets/dot-fullstack.svg" height="12"> Full-Stack &nbsp;·&nbsp; <img src="assets/dot-ml.svg" height="12"> Machine Learning &nbsp;·&nbsp; <img src="assets/dot-ai.svg" height="12"> AI &nbsp;·&nbsp; <img src="assets/dot-cloud.svg" height="12"> Cloud & DevOps</p>
 
@@ -44,11 +44,11 @@ Final-year **B.Tech Computer Science** student at **SRM Institute of Science and
 
 <img src="assets/h-experience.svg" alt="Experience" width="100%">
 
-<p align="center"><img src="assets/experience.svg" alt="WSAI Intern, IIT Madras (Jun–Jul 2026) · Deep Learning Intern, NIT Delhi (Jul–Aug 2025) · B.Tech CSE, SRM IST (2023–2027)" width="100%"></p>
+<p align="center"><img src="assets/experience.svg" alt="WSAI Intern, IIT Madras (Jun–Jul 2026) · Deep Learning Intern, NIT Delhi (Jul–Aug 2025)" width="100%"></p>
 
 <img src="assets/h-achievements.svg" alt="Achievements" width="100%">
 
-<p align="center"><img src="assets/achievements.svg" alt="CGPA 9.35 · 1st place Schneider Electric HMI Hackathon · Paper at AITA'26 (Springer)" width="100%"></p>
+<p align="center"><img src="assets/achievements.svg" alt="1st place Schneider Electric HMI Hackathon (200+ teams) · Paper at AITA'26 (Springer) · 1st place RaktShak" width="100%"></p>
 
 <img src="assets/h-toolkit.svg" alt="Toolkit" width="100%">
 
