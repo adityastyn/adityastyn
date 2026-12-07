@@ -13,9 +13,7 @@
 
 Final-year **B.Tech Computer Science** student at **SRM Institute of Science and Technology** who builds **AI/ML solutions end to end**: LLM-integrated pipelines, deep-learning models, REST APIs and dashboards. Interned at **IIT Madras** (Responsible AI) and **NIT Delhi**, and won **1st place** at the Schneider Electric HMI Hackathon.
 
-One profile, five lenses, the same as [my site](https://adityastyn-portfolio.vercel.app). Every project below takes the colour of its lens:
-
-<p align="center"><img src="assets/dot-common.svg" height="12"> Everything &nbsp;·&nbsp; <img src="assets/dot-fullstack.svg" height="12"> Full-Stack &nbsp;·&nbsp; <img src="assets/dot-ml.svg" height="12"> Machine Learning &nbsp;·&nbsp; <img src="assets/dot-ai.svg" height="12"> AI &nbsp;·&nbsp; <img src="assets/dot-cloud.svg" height="12"> Cloud & DevOps</p>
+<p align="center"><img src="assets/dot-common.svg" height="12"> Others &nbsp;·&nbsp; <img src="assets/dot-fullstack.svg" height="12"> Full-Stack &nbsp;·&nbsp; <img src="assets/dot-ml.svg" height="12"> Machine Learning &nbsp;·&nbsp; <img src="assets/dot-ai.svg" height="12"> AI &nbsp;·&nbsp; <img src="assets/dot-cloud.svg" height="12"> Cloud & DevOps</p>
 
 <img src="assets/h-projects.svg" alt="Projects" width="100%">
 
@@ -24,19 +22,19 @@ One profile, five lenses, the same as [my site](https://adityastyn-portfolio.ver
   <a href="https://github.com/adityastyn/Privacy-Budget-Visualizer"><img src="assets/p-Privacy-Budget-Visualizer.svg" alt="Privacy Budget Visualizer" width="49%"></a>
 </p>
 <p align="center">
+  <a href="https://github.com/adityastyn/Sattvam-Android"><img src="assets/p-Sattvam-Android.svg" alt="Sattvam Android" width="49%"></a>
   <a href="https://github.com/adityastyn/devops-k8s-projects"><img src="assets/p-devops-k8s-projects.svg" alt="DevOps on Kubernetes" width="49%"></a>
-  <a href="https://github.com/adityastyn/ShopEase"><img src="assets/p-ShopEase.svg" alt="ShopEase" width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/adityastyn/Prep-Mate-AI"><img src="assets/p-Prep-Mate-AI.svg" alt="Prep-Mate AI" width="49%"></a>
+  <a href="https://github.com/adityastyn/ShopEase"><img src="assets/p-ShopEase.svg" alt="ShopEase" width="49%"></a>
   <a href="https://github.com/adityastyn/MemoraAR"><img src="assets/p-MemoraAR.svg" alt="MemoraAR" width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/adityastyn/Sattvam-Android"><img src="assets/p-Sattvam-Android.svg" alt="Sattvam Android" width="49%"></a>
-  <a href="https://github.com/adityastyn/ecom-devops"><img src="assets/p-ecom-devops.svg" alt="E-commerce DevOps" width="49%"></a>
+  <a href="https://github.com/adityastyn/Prep-Mate-AI"><img src="assets/p-Prep-Mate-AI.svg" alt="Prep-Mate AI" width="49%"></a>
+  <a href="https://github.com/adityastyn/RaktShak"><img src="assets/p-RaktShak.svg" alt="RaktShak" width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/adityastyn/RaktShak"><img src="assets/p-RaktShak.svg" alt="RaktShak" width="49%"></a>
+  <a href="https://github.com/adityastyn/ecom-devops"><img src="assets/p-ecom-devops.svg" alt="E-commerce DevOps" width="49%"></a>
   <a href="https://github.com/adityastyn/DBMS-Restaurant-Management-System"><img src="assets/p-DBMS-Restaurant-Management-System.svg" alt="Restaurant Management System" width="49%"></a>
 </p>
 <p align="center">
