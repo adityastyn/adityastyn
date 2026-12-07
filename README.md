@@ -11,7 +11,7 @@
 
 <img src="assets/h-about.svg" alt="About" width="100%">
 
-Developer building **AI/ML solutions end to end**: LLM-integrated pipelines, deep-learning models, REST APIs and dashboards. Interned at **IIT Madras** (Responsible AI) and **NIT Delhi**, and won **1st place** at the Schneider Electric HMI Hackathon.
+Developer building **AI/ML solutions end to end**: LLM-integrated pipelines, deep-learning models, REST APIs and dashboards. Previously interned at **IIT Madras** (Centre for Responsible AI) and **NIT Delhi** (DAVISE Lab).
 
 <p align="center"><img src="assets/dot-common.svg" height="12"> Others &nbsp;·&nbsp; <img src="assets/dot-fullstack.svg" height="12"> Full-Stack &nbsp;·&nbsp; <img src="assets/dot-ml.svg" height="12"> Machine Learning &nbsp;·&nbsp; <img src="assets/dot-ai.svg" height="12"> AI &nbsp;·&nbsp; <img src="assets/dot-cloud.svg" height="12"> Cloud & DevOps</p>
 
