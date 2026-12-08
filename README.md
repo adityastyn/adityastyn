@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://adityastyn-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://adityastyn-portfolio.vercel.app/resume.pdf"><b>Résumé</b></a> &nbsp;·&nbsp;
+  <a href="https://adityastyn-portfolio.vercel.app/resume.pdf"><b>Resume</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/aditya-satyanarayanan"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://adityastyn-portfolio.vercel.app/#/contact"><b>Contact</b></a>
 </p>
